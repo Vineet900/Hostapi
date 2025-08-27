@@ -1,0 +1,1444 @@
+[
+  {
+    "title": "HTML Basic Structure",
+    "description": "Learn the fundamental structure of every HTML document.",
+    "content": {
+      "sections": [
+        { "title": "DOCTYPE Declaration", "content": "The <!DOCTYPE html> declaration defines the document type and HTML version." },
+        { "title": "HTML Element", "content": "The <html> element is the root element of an HTML page and should include the lang attribute." },
+        { "title": "Head Section", "content": "The <head> element contains meta information, title, styles, and scripts." },
+        { "title": "Body Section", "content": "The <body> element contains all visible content of the webpage." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "structure", "basics"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Web Master",
+    "views": 1250,
+    "likes": 320
+  },
+  {
+    "title": "HTML Text Formatting",
+    "description": "Master text content and formatting tags in HTML.",
+    "content": {
+      "sections": [
+        { "title": "Headings", "content": "Learn about <h1> to <h6> tags for creating hierarchical headings." },
+        { "title": "Paragraphs", "content": "Use <p> tags for paragraphs and <br> for line breaks." },
+        { "title": "Text Formatting", "content": "Explore <strong>, <em>, <u>, <s> for bold, italic, underline, and strikethrough text." },
+        { "title": "Special Characters", "content": "Understand how to use HTML entities like &amp;, &lt;, &gt;, and &copy;" }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "text", "formatting"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Content Writer",
+    "views": 890,
+    "likes": 210
+  },
+  {
+    "title": "HTML Lists and Organization",
+    "description": "Create organized content with different types of lists.",
+    "content": {
+      "sections": [
+        { "title": "Unordered Lists", "content": "Use <ul> and <li> for bullet-point lists." },
+        { "title": "Ordered Lists", "content": "Use <ol> and <li> for numbered lists with various numbering styles." },
+        { "title": "Description Lists", "content": "Use <dl>, <dt>, and <dd> for term-description pairs." },
+        { "title": "Nested Lists", "content": "Learn how to create complex nested list structures." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "lists", "organization"],
+    "level": "Beginner",
+    "published": true,
+    "author": "UI Designer",
+    "views": 670,
+    "likes": 180
+  },
+  {
+    "title": "HTML Links and Navigation",
+    "description": "Create hyperlinks and navigation systems in HTML.",
+    "content": {
+      "sections": [
+        { "title": "Anchor Tags", "content": "Use <a href=''> to create hyperlinks to other pages or resources." },
+        { "title": "Link Targets", "content": "Learn about _blank, _self, _parent, and _top target attributes." },
+        { "title": "Internal Links", "content": "Create links to specific sections within the same page using IDs." },
+        { "title": "Navigation Menus", "content": "Build navigation menus using <nav> and list elements." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "links", "navigation"],
+    "level": "Beginner",
+    "published": true,
+    "author": "UX Designer",
+    "views": 950,
+    "likes": 240
+  },
+  {
+    "title": "HTML Images and Media",
+    "description": "Embed images, audio, and video content in web pages.",
+    "content": {
+      "sections": [
+        { "title": "Image Tags", "content": "Use <img> with src, alt, width, and height attributes for images." },
+        { "title": "Audio Content", "content": "Embed audio files with <audio> and controls attribute." },
+        { "title": "Video Content", "content": "Use <video> tag with controls, autoplay, and loop attributes." },
+        { "title": "Responsive Images", "content": "Implement srcset and sizes attributes for responsive images." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "images", "media", "multimedia"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Media Specialist",
+    "views": 780,
+    "likes": 190
+  },
+  {
+    "title": "HTML Tables for Data",
+    "description": "Create structured data tables with HTML table elements.",
+    "content": {
+      "sections": [
+        { "title": "Basic Table Structure", "content": "Use <table>, <tr>, <th>, and <td> for basic table creation." },
+        { "title": "Table Headers and Footers", "content": "Implement <thead>, <tfoot>, and <tbody> for organized tables." },
+        { "title": "Table Accessibility", "content": "Use scope, headers, and caption attributes for accessible tables." },
+        { "title": "Advanced Table Features", "content": "Learn about colspan, rowspan, and styling tables with CSS." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "tables", "data", "accessibility"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Data Analyst",
+    "views": 620,
+    "likes": 150
+  },
+  {
+    "title": "HTML Forms and User Input",
+    "description": "Create interactive forms to collect user input and data.",
+    "content": {
+      "sections": [
+        { "title": "Form Structure", "content": "Use <form> with action and method attributes for form submission." },
+        { "title": "Input Types", "content": "Explore text, email, password, number, checkbox, radio, and file inputs." },
+        { "title": "Form Validation", "content": "Implement required, pattern, min, max, and maxlength attributes." },
+        { "title": "Advanced Form Elements", "content": "Use <select>, <textarea>, <fieldset>, and <legend> for complex forms." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "forms", "input", "validation"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Form Developer",
+    "views": 1100,
+    "likes": 280
+  },
+  {
+    "title": "HTML5 Semantic Elements",
+    "description": "Use semantic HTML5 tags for better structure and SEO.",
+    "content": {
+      "sections": [
+        { "title": "Semantic Layout", "content": "Use <header>, <nav>, <main>, <article>, <section>, <aside>, and <footer>." },
+        { "title": "Document Outline", "content": "Understand how semantic elements create a meaningful document structure." },
+        { "title": "Accessibility Benefits", "content": "Learn how semantic HTML improves screen reader compatibility." },
+        { "title": "SEO Advantages", "content": "Discover how semantic markup enhances search engine optimization." }
+      ]
+    },
+    "category": "HTML5",
+    "tags": ["HTML5", "semantic", "SEO", "accessibility"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "SEO Expert",
+    "views": 1350,
+    "likes": 350
+  },
+  {
+    "title": "HTML Metadata and Head Elements",
+    "description": "Optimize your web pages with proper metadata and head elements.",
+    "content": {
+      "sections": [
+        { "title": "Title Tag", "content": "Use <title> for page titles shown in browser tabs and search results." },
+        { "title": "Meta Tags", "content": "Implement charset, viewport, description, and keywords meta tags." },
+        { "title": "Favicon Implementation", "content": "Add favicon using <link rel='icon'> in the head section." },
+        { "title": "External Resources", "content": "Link CSS files and scripts using <link> and <script> tags." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "metadata", "SEO", "optimization"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Web Optimizer",
+    "views": 720,
+    "likes": 170
+  },
+  {
+    "title": "Advanced HTML Techniques",
+    "description": "Master advanced HTML features for modern web development.",
+    "content": {
+      "sections": [
+        { "title": "Custom Data Attributes", "content": "Use data-* attributes for storing custom data private to the page." },
+        { "title": "Embedding Content", "content": "Use <iframe> and <embed> for embedding external content." },
+        { "title": "Web Components", "content": "Introduction to custom elements and HTML templates." },
+        { "title": "Performance Optimization", "content": "Implement lazy loading, preloading, and prefetching techniques." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "advanced", "web-components", "performance"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Senior Developer",
+    "views": 580,
+    "likes": 140
+  },
+  {
+    "title": "HTML Best Practices",
+    "description": "Follow industry best practices for writing clean, maintainable HTML.",
+    "content": {
+      "sections": [
+        { "title": "Code Validation", "content": "Use W3C validation tools to ensure standards compliance." },
+        { "title": "Accessibility Standards", "content": "Implement ARIA roles and proper semantic structure for accessibility." },
+        { "title": "Performance Considerations", "content": "Optimize HTML for fast loading and efficient rendering." },
+        { "title": "Maintainability", "content": "Write clean, well-commented, and organized HTML code." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "best-practices", "accessibility", "performance"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Lead Developer",
+    "views": 830,
+    "likes": 220
+  },
+
+  
+  {
+    "title": "Responsive Web Design with HTML",
+    "description": "Learn how to create websites that look great on all devices using HTML and responsive techniques.",
+    "content": {
+      "sections": [
+        { "title": "Viewport Meta Tag", "content": "Understand the importance of <meta name='viewport' content='width=device-width, initial-scale=1.0'> for responsive design." },
+        { "title": "Responsive Images", "content": "Use srcset, sizes, and picture elements to serve appropriate images for different screen sizes." },
+        { "title": "Semantic HTML for Responsiveness", "content": "Leverage semantic elements that naturally adapt to different layouts and screen sizes." },
+        { "title": "Mobile-First Approach", "content": "Learn how to structure HTML with a mobile-first mindset for better responsiveness." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "responsive", "mobile", "web-design"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Responsive Designer",
+    "views": 920,
+    "likes": 230
+  },
+  {
+    "title": "HTML Style Guide and Best Practices",
+    "description": "Follow consistent coding standards and best practices for writing clean, maintainable HTML.",
+    "content": {
+      "sections": [
+        { "title": "Code Formatting", "content": "Learn proper indentation, line breaks, and consistent formatting practices." },
+        { "title": "Naming Conventions", "content": "Follow consistent naming for IDs, classes, and file names (camelCase, kebab-case, etc.)." },
+        { "title": "Accessibility Standards", "content": "Implement ARIA roles, alt texts, and proper semantic structure for inclusive design." },
+        { "title": "Performance Optimization", "content": "Minimize DOM size, optimize assets, and use efficient HTML structures." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "style-guide", "best-practices", "clean-code"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Code Quality Expert",
+    "views": 680,
+    "likes": 190
+  },
+  {
+    "title": "HTML Character Sets and Encoding",
+    "description": "Understand character encoding and how to handle special characters in HTML documents.",
+    "content": {
+      "sections": [
+        { "title": "Character Encoding Declaration", "content": "Use <meta charset='UTF-8'> to specify character encoding for proper text rendering." },
+        { "title": "HTML Entities", "content": "Learn to use entities like &amp;, &lt;, &gt;, &copy;, &nbsp; for special characters." },
+        { "title": "Unicode Support", "content": "Understand how UTF-8 encoding supports international characters and symbols." },
+        { "title": "Special Character Handling", "content": "Proper techniques for displaying mathematical symbols, currency signs, and other special characters." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "charset", "encoding", "unicode", "entities"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Localization Specialist",
+    "views": 510,
+    "likes": 130
+  },
+  {
+    "title": "HTML vs XHTML: Understanding the Differences",
+    "description": "Compare and contrast HTML and XHTML, and understand when to use each.",
+    "content": {
+      "sections": [
+        { "title": "Syntax Differences", "content": "Learn about the strict syntax requirements of XHTML vs the more forgiving HTML syntax." },
+        { "title": "Document Structure", "content": "Compare the DOCTYPE declarations and document structure requirements." },
+        { "title": "MIME Types", "content": "Understand the importance of proper MIME types for XHTML documents." },
+        { "title": "Modern Usage", "content": "Learn when to use HTML5 vs XHTML in contemporary web development." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "XHTML", "comparison", "web-standards"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Standards Expert",
+    "views": 430,
+    "likes": 110
+  },
+  {
+    "title": "Advanced HTML Forms Mastery",
+    "description": "Deep dive into advanced form techniques, validation, and user experience.",
+    "content": {
+      "sections": [
+        { "title": "Complex Form Structures", "content": "Create multi-step forms, conditional fields, and dynamic form elements." },
+        { "title": "Advanced Input Types", "content": "Master date pickers, color selectors, range sliders, and file uploads." },
+        { "title": "Form Validation Techniques", "content": "Implement custom validation patterns, error messages, and user feedback." },
+        { "title": "Accessible Forms", "content": "Ensure forms are accessible with proper labels, ARIA attributes, and keyboard navigation." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "forms", "validation", "accessibility", "UX"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Form Specialist",
+    "views": 750,
+    "likes": 210
+  },
+  {
+    "title": "HTML APIs and Web Technologies",
+    "description": "Explore built-in browser APIs and how HTML integrates with modern web technologies.",
+    "content": {
+      "sections": [
+        { "title": "Canvas API", "content": "Use <canvas> element for drawing graphics, animations, and games programmatically." },
+        { "title": "Geolocation API", "content": "Integrate location services with HTML for location-aware applications." },
+        { "title": "Web Storage API", "content": "Implement localStorage and sessionStorage for client-side data persistence." },
+        { "title": "Drag and Drop API", "content": "Create interactive drag-and-drop interfaces using native HTML5 capabilities." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "APIs", "javascript", "web-technologies"],
+    "level": "Advanced",
+    "published": true,
+    "author": "API Developer",
+    "views": 890,
+    "likes": 240
+  },
+  {
+    "title": "HTML Media and Embedded Content",
+    "description": "Master embedding various media types and external content in HTML documents.",
+    "content": {
+      "sections": [
+        { "title": "Audio and Video Elements", "content": "Advanced usage of <audio> and <video> tags with custom controls and events." },
+        { "title": "Iframe Embedding", "content": "Safely embed external content using <iframe> with proper security attributes." },
+        { "title": "SVG Integration", "content": "Embed and manipulate SVG graphics directly in HTML documents." },
+        { "title": "Third-Party Embeds", "content": "Integrate social media, maps, and other third-party content seamlessly." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "media", "embedding", "multimedia", "SVG"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Media Integration Expert",
+    "views": 620,
+    "likes": 170
+  },
+  {
+    "title": "HTML Performance Optimization",
+    "description": "Techniques to optimize HTML for faster loading and better user experience.",
+    "content": {
+      "sections": [
+        { "title": "Efficient DOM Structure", "content": "Create lightweight DOM structures for faster rendering and parsing." },
+        { "title": "Resource Loading Optimization", "content": "Use preload, prefetch, and lazy loading attributes for optimal resource loading." },
+        { "title": "Minification and Compression", "content": "Implement HTML minification and proper compression techniques." },
+        { "title": "Caching Strategies", "content": "Leverage browser caching through proper HTML structure and headers." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "performance", "optimization", "speed", "SEO"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Performance Engineer",
+    "views": 780,
+    "likes": 220
+  },
+  {
+    "title": "HTML Accessibility Deep Dive",
+    "description": "Comprehensive guide to making HTML content accessible to all users.",
+    "content": {
+      "sections": [
+        { "title": "ARIA Roles and Attributes", "content": "Implement Accessible Rich Internet Applications (ARIA) for enhanced accessibility." },
+        { "title": "Semantic HTML for Accessibility", "content": "Use proper semantic elements to improve screen reader compatibility." },
+        { "title": "Keyboard Navigation", "content": "Ensure all interactive elements are fully accessible via keyboard." },
+        { "title": "Accessibility Testing", "content": "Learn tools and techniques for testing HTML accessibility compliance." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "accessibility", "ARIA", "a11y", "inclusive-design"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Accessibility Specialist",
+    "views": 670,
+    "likes": 190
+  },
+  {
+    "title": "HTML Microdata and Structured Data",
+    "description": "Implement structured data using microdata for better SEO and rich snippets.",
+    "content": {
+      "sections": [
+        { "title": "Schema.org Vocabulary", "content": "Use schema.org microdata to describe content for search engines." },
+        { "title": "Rich Snippets", "content": "Implement structured data for enhanced search result appearances." },
+        { "title": "JSON-LD vs Microdata", "content": "Compare different structured data formats and their implementation." },
+        { "title": "SEO Benefits", "content": "Understand how structured data improves search engine visibility and rankings." }
+      ]
+    },
+    "category": "HTML",
+    "tags": ["HTML", "microdata", "structured-data", "SEO", "schema.org"],
+    "level": "Advanced",
+    "published": true,
+    "author": "SEO Technical Expert",
+    "views": 540,
+    "likes": 160
+  },
+
+  
+  {
+    "title": "CSS Backgrounds and Colors",
+    "description": "Learn how to style backgrounds and work with colors in CSS.",
+    "content": {
+      "sections": [
+        { "title": "Background Properties", "content": "Use background-color, background-image, background-repeat, background-position, and background-size to style element backgrounds." },
+        { "title": "Color Values", "content": "Understand different color formats: named colors, HEX, RGB, RGBA, HSL, and HSLA values." },
+        { "title": "Gradient Backgrounds", "content": "Create linear and radial gradients using background-image with gradient functions." },
+        { "title": "Multiple Backgrounds", "content": "Layer multiple background images on a single element using comma-separated values." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "background", "colors", "gradients"],
+    "level": "Beginner",
+    "published": true,
+    "author": "CSS Designer",
+    "views": 1450,
+    "likes": 380
+  },
+  {
+    "title": "CSS Box Model: Margins and Padding",
+    "description": "Master the CSS box model and spacing with margins and padding.",
+    "content": {
+      "sections": [
+        { "title": "Box Model Fundamentals", "content": "Understand content, padding, border, and margin - the four components of the CSS box model." },
+        { "title": "Margin Properties", "content": "Use margin, margin-top, margin-right, margin-bottom, margin-left, and negative margins for spacing." },
+        { "title": "Padding Properties", "content": "Apply padding, padding-top, padding-right, padding-bottom, and padding-left for internal spacing." },
+        { "title": "Box-Sizing", "content": "Use box-sizing: border-box to include padding and border in element's total width and height." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "box-model", "margins", "padding", "spacing"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Layout Specialist",
+    "views": 1670,
+    "likes": 420
+  },
+  {
+    "title": "CSS Dimensions: Height, Width, and Max-Width",
+    "description": "Control element sizing with height, width, and responsive constraints.",
+    "content": {
+      "sections": [
+        { "title": "Width and Height", "content": "Use width, height, min-width, min-height, max-width, and max-height properties." },
+        { "title": "Percentage Units", "content": "Create fluid layouts using percentage-based dimensions relative to parent elements." },
+        { "title": "Viewport Units", "content": "Use vw, vh, vmin, and vmax units for responsive sizing relative to viewport size." },
+        { "title": "Aspect Ratio", "content": "Maintain element proportions using aspect-ratio property and padding techniques." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "dimensions", "responsive", "sizing", "layout"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Responsive Developer",
+    "views": 1230,
+    "likes": 340
+  },
+  {
+    "title": "CSS Text Styling and Fonts",
+    "description": "Style text content and work with web fonts in CSS.",
+    "content": {
+      "sections": [
+        { "title": "Text Properties", "content": "Use color, text-align, text-decoration, text-transform, line-height, and letter-spacing." },
+        { "title": "Web Fonts", "content": "Implement @font-face rule and use Google Fonts, Adobe Fonts, or custom font files." },
+        { "title": "Font Properties", "content": "Control font-family, font-size, font-weight, font-style, and font-variant." },
+        { "title": "Text Effects", "content": "Create text shadows, gradients on text, and other advanced typographic effects." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "typography", "fonts", "text-styling", "web-fonts"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Typography Expert",
+    "views": 1560,
+    "likes": 410
+  },
+  {
+    "title": "CSS Display and Positioning",
+    "description": "Master layout control with display properties and positioning techniques.",
+    "content": {
+      "sections": [
+        { "title": "Display Properties", "content": "Use display: block, inline, inline-block, flex, grid, and none to control element flow." },
+        { "title": "Positioning", "content": "Implement position: static, relative, absolute, fixed, and sticky with top, right, bottom, left." },
+        { "title": "Z-Index", "content": "Control stacking context and element overlap using z-index property." },
+        { "title": "Float and Clear", "content": "Use float and clear properties for traditional text wrapping and layout techniques." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "display", "positioning", "layout", "z-index"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Layout Engineer",
+    "views": 1380,
+    "likes": 370
+  },
+  {
+    "title": "CSS Flexbox Layout",
+    "description": "Master modern one-dimensional layout with CSS Flexbox.",
+    "content": {
+      "sections": [
+        { "title": "Flex Container", "content": "Use display: flex and control layout with justify-content, align-items, and flex-direction." },
+        { "title": "Flex Items", "content": "Control individual flex items with order, flex-grow, flex-shrink, and flex-basis." },
+        { "title": "Alignment", "content": "Master align-self, align-content, and advanced alignment techniques." },
+        { "title": "Responsive Flexbox", "content": "Create responsive layouts that adapt to different screen sizes using flexbox properties." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "flexbox", "layout", "responsive", "alignment"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Flexbox Expert",
+    "views": 1920,
+    "likes": 510
+  },
+  {
+    "title": "CSS Grid Layout",
+    "description": "Create complex two-dimensional layouts with CSS Grid.",
+    "content": {
+      "sections": [
+        { "title": "Grid Container", "content": "Use display: grid and define grid template with grid-template-columns, grid-template-rows." },
+        { "title": "Grid Items", "content": "Place items using grid-column, grid-row, grid-area, and named grid lines." },
+        { "title": "Grid Areas", "content": "Create named grid areas for intuitive layout management and responsive design." },
+        { "title": "Advanced Grid", "content": "Use grid-auto-flow, grid-gap, and minmax() function for sophisticated layouts." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "grid", "layout", "responsive", "two-dimensional"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Grid Specialist",
+    "views": 1780,
+    "likes": 480
+  },
+  {
+    "title": "CSS Transforms and Animations",
+    "description": "Create smooth animations and transformations with CSS.",
+    "content": {
+      "sections": [
+        { "title": "Transforms", "content": "Use transform: translate(), rotate(), scale(), skew(), and matrix() for element transformations." },
+        { "title": "Transitions", "content": "Create smooth property changes with transition, transition-property, transition-duration, etc." },
+        { "title": "Keyframe Animations", "content": "Use @keyframes rule with animation-name, animation-duration, animation-timing-function." },
+        { "title": "Animation Properties", "content": "Control animation iteration, direction, delay, and fill-mode for complex animations." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "animations", "transforms", "transitions", "keyframes"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Animation Designer",
+    "views": 1640,
+    "likes": 440
+  },
+  {
+    "title": "CSS Variables and Custom Properties",
+    "description": "Use CSS custom properties for maintainable and dynamic styling.",
+    "content": {
+      "sections": [
+        { "title": "Variable Declaration", "content": "Declare custom properties using --variable-name: value; in :root or specific selectors." },
+        { "title": "Variable Usage", "content": "Access variables with var(--variable-name) function throughout your stylesheets." },
+        { "title": "Dynamic Variables", "content": "Update CSS variables with JavaScript for theme switching and dynamic styling." },
+        { "title": "Fallback Values", "content": "Provide fallback values using var(--variable, fallback) for better robustness." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "variables", "custom-properties", "theming", "maintenance"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "CSS Architect",
+    "views": 1350,
+    "likes": 360
+  },
+  {
+    "title": "Sass: CSS Preprocessor",
+    "description": "Enhance CSS with Sass features for more maintainable and powerful stylesheets.",
+    "content": {
+      "sections": [
+        { "title": "Variables in Sass", "content": "Use $variable: value syntax for more powerful variables than CSS custom properties." },
+        { "title": "Nesting", "content": "Nest CSS rules for better organization and reduced repetition." },
+        { "title": "Mixins and Functions", "content": "Create reusable code blocks with @mixin and @include, and functions with @function." },
+        { "title": "Partials and Imports", "content": "Organize code into partial files and use @use or @import to combine them." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "Sass", "preprocessor", "mixins", "variables"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Sass Expert",
+    "views": 980,
+    "likes": 290
+  },
+  {
+    "title": "CSS Forms and UI Components",
+    "description": "Style forms, buttons, and create interactive UI components with CSS.",
+    "content": {
+      "sections": [
+        { "title": "Form Styling", "content": "Style input fields, textareas, selects, checkboxes, and radio buttons with CSS." },
+        { "title": "Button Design", "content": "Create attractive buttons with hover, active, focus states and transitions." },
+        { "title": "Navigation Bars", "content": "Build responsive navigation menus with flexbox or grid layout." },
+        { "title": "Dropdowns and Modals", "content": "Create dropdown menus, tooltips, and modal dialogs using CSS positioning and transitions." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "forms", "buttons", "UI", "components"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "UI Developer",
+    "views": 1520,
+    "likes": 400
+  },
+  {
+    "title": "CSS Advanced Effects and Features",
+    "description": "Explore advanced CSS effects like shadows, filters, and blend modes.",
+    "content": {
+      "sections": [
+        { "title": "Shadows and Glows", "content": "Use box-shadow and text-shadow for depth and visual effects." },
+        { "title": "Filters", "content": "Apply filter: blur(), brightness(), contrast(), grayscale(), and other image effects." },
+        { "title": "Blend Modes", "content": "Use background-blend-mode and mix-blend-mode for creative color blending effects." },
+        { "title": "Clip-path and Mask", "content": "Create custom shapes and reveal effects with clip-path and mask properties." }
+      ]
+    },
+    "category": "CSS",
+    "tags": ["CSS", "effects", "shadows", "filters", "blend-modes"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Effects Specialist",
+    "views": 1120,
+    "likes": 320
+  },
+
+
+  
+  
+  
+  {
+    "title": "JavaScript: Where To and Basics",
+    "description": "Learn where to place JavaScript code and the fundamental syntax.",
+    "content": {
+      "sections": [
+        { "title": "Internal JavaScript", "content": "Place code between <script> tags in HTML: <script>console.log('Hello World!');</script>" },
+        { "title": "External JavaScript", "content": "Link external .js files: <script src='script.js'></script>" },
+        { "title": "JavaScript Output", "content": "Use console.log(), document.write(), alert(), and innerHTML for output." },
+        { "title": "Basic Syntax", "content": "Understand statements, semicolons, comments (// and /* */), and case sensitivity." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "basics", "syntax", "placement"],
+    "level": "Beginner",
+    "published": true,
+    "author": "JS Instructor",
+    "views": 2100,
+    "likes": 520
+  },
+  {
+    "title": "JavaScript Variables and Data Types",
+    "description": "Understand variables and different data types in JavaScript.",
+    "content": {
+      "sections": [
+        { "title": "Variable Declaration", "content": "Use var, let, and const to declare variables. Prefer const and let over var." },
+        { "title": "Primitive Data Types", "content": "String, Number, Boolean, Undefined, Null, Symbol, and BigInt." },
+        { "title": "Dynamic Typing", "content": "JavaScript is dynamically typed: let x = 5; x = 'hello'; is allowed." },
+        { "title": "Type Conversion", "content": "Convert between types: String(), Number(), Boolean(), and implicit conversion." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "variables", "data-types", "let", "const"],
+    "level": "Beginner",
+    "published": true,
+    "author": "JS Fundamentals",
+    "views": 1850,
+    "likes": 460
+  },
+  {
+    "title": "JavaScript Operators",
+    "description": "Learn about arithmetic, assignment, comparison, and logical operators.",
+    "content": {
+      "sections": [
+        { "title": "Arithmetic Operators", "content": "+ , - , * , / , % (modulus), ** (exponentiation), ++, --" },
+        { "title": "Assignment Operators", "content": "= , += , -= , *= , /= , %= , **=" },
+        { "title": "Comparison Operators", "content": "== , === , != , !== , > , < , >= , <=" },
+        { "title": "Logical Operators", "content": "&& (and), || (or), ! (not), ?? (nullish coalescing)" }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "operators", "arithmetic", "comparison", "logical"],
+    "level": "Beginner",
+    "published": true,
+    "author": "JS Operator Guide",
+    "views": 1670,
+    "likes": 410
+  },
+  {
+    "title": "JavaScript Functions",
+    "description": "Master function declaration, expressions, arrows, and parameters.",
+    "content": {
+      "sections": [
+        { "title": "Function Declaration", "content": "function myFunction() { } - hoisted and available before declaration." },
+        { "title": "Function Expression", "content": "const myFunction = function() { } - not hoisted, assigned at runtime." },
+        { "title": "Arrow Functions", "content": "const myFunction = () => { } - concise syntax, no own 'this'." },
+        { "title": "Parameters and Arguments", "content": "Default parameters, rest parameters (...args), and arguments object." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "functions", "arrow-functions", "parameters"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Function Master",
+    "views": 1980,
+    "likes": 490
+  },
+  {
+    "title": "JavaScript Objects and Arrays",
+    "description": "Work with objects and arrays for structured data storage.",
+    "content": {
+      "sections": [
+        { "title": "Object Creation", "content": "const obj = { key: 'value' }; or new Object(). Access with dot or bracket notation." },
+        { "title": "Array Methods", "content": "push(), pop(), shift(), unshift(), map(), filter(), reduce(), forEach()." },
+        { "title": "Object Methods", "content": "Object.keys(), Object.values(), Object.entries(), and object destructuring." },
+        { "title": "JSON", "content": "JSON.stringify() to convert to string, JSON.parse() to convert to object." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "objects", "arrays", "JSON", "methods"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Data Structures Pro",
+    "views": 1760,
+    "likes": 450
+  },
+  {
+    "title": "JavaScript Strings and Numbers",
+    "description": "Manipulate strings and work with numbers effectively.",
+    "content": {
+      "sections": [
+        { "title": "String Methods", "content": "length, toUpperCase(), toLowerCase(), trim(), slice(), substring(), split()." },
+        { "title": "Template Literals", "content": "Use backticks for multi-line strings and interpolation: `Hello ${name}`." },
+        { "title": "Number Methods", "content": "toString(), toFixed(), toPrecision(), parseInt(), parseFloat()." },
+        { "title": "Math Object", "content": "Math.random(), Math.round(), Math.floor(), Math.ceil(), Math.max(), Math.min()." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "strings", "numbers", "math", "template-literals"],
+    "level": "Beginner",
+    "published": true,
+    "author": "String & Number Expert",
+    "views": 1590,
+    "likes": 390
+  },
+  {
+    "title": "JavaScript Loops and Control Flow",
+    "description": "Control program flow with loops and conditional statements.",
+    "content": {
+      "sections": [
+        { "title": "Loop Types", "content": "for, while, do...while, for...in (objects), for...of (arrays/iterables)." },
+        { "title": "Conditional Statements", "content": "if, else if, else, switch case with break and default." },
+        { "title": "Break and Continue", "content": "break exits the loop entirely, continue skips to the next iteration." },
+        { "title": "Ternary Operator", "content": "condition ? exprIfTrue : exprIfFalse for concise conditionals." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "loops", "control-flow", "break", "continue"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Control Flow Specialist",
+    "views": 1720,
+    "likes": 430
+  },
+  {
+    "title": "JavaScript Scope and Code Blocks",
+    "description": "Understand variable scope and code block behavior.",
+    "content": {
+      "sections": [
+        { "title": "Global Scope", "content": "Variables declared outside any function or block are global." },
+        { "title": "Function Scope", "content": "var has function scope: visible within the function it's declared in." },
+        { "title": "Block Scope", "content": "let and const have block scope: visible only within { } blocks." },
+        { "title": "Hoisting", "content": "var declarations are hoisted (but not assignments). let/const are not hoisted." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "scope", "hoisting", "block-scope", "function-scope"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Scope Guru",
+    "views": 1480,
+    "likes": 370
+  },
+  {
+    "title": "JavaScript Booleans and Comparisons",
+    "description": "Work with boolean logic and comparison operations.",
+    "content": {
+      "sections": [
+        { "title": "Truthy and Falsy", "content": "Falsy: false, 0, '', null, undefined, NaN. Everything else is truthy." },
+        { "title": "Boolean Conversion", "content": "Use Boolean() or !! to convert any value to true or false." },
+        { "title": "Comparison Operators", "content": "== (loose equality), === (strict equality), !=, !==, >, <, >=, <=" },
+        { "title": "Logical Operators", "content": "&& (returns first falsy or last truthy), || (returns first truthy or last falsy)" }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "booleans", "comparisons", "truthy", "falsy"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Boolean Master",
+    "views": 1390,
+    "likes": 340
+  },
+  {
+    "title": "JavaScript Dates and Random Numbers",
+    "description": "Work with dates, times, and generate random numbers.",
+    "content": {
+      "sections": [
+        { "title": "Date Object", "content": "const now = new Date(); Methods: getFullYear(), getMonth(), getDate(), getHours()." },
+        { "title": "Date Formatting", "content": "toDateString(), toISOString(), toLocaleDateString(), and custom formatting." },
+        { "title": "Random Numbers", "content": "Math.random() returns float between 0 (inclusive) and 1 (exclusive)." },
+        { "title": "Random Integers", "content": "Math.floor(Math.random() * (max - min + 1)) + min for range min-max." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "dates", "time", "random", "math"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Date & Random Pro",
+    "views": 1260,
+    "likes": 310
+  },
+  {
+    "title": "JavaScript Events and Event Handling",
+    "description": "Handle user interactions and browser events.",
+    "content": {
+      "sections": [
+        { "title": "Event Listeners", "content": "element.addEventListener('click', handler) to respond to events." },
+        { "title": "Common Events", "content": "click, mouseover, mouseout, keydown, keyup, load, submit, change." },
+        { "title": "Event Object", "content": "Access event properties: target, type, preventDefault(), stopPropagation()." },
+        { "title": "Event Delegation", "content": "Attach event listener to parent to handle events from child elements." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "events", "event-handling", "DOM-events"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Event Handler",
+    "views": 1630,
+    "likes": 420
+  },
+  {
+    "title": "JavaScript Error Handling",
+    "description": "Handle errors gracefully with try-catch and custom errors.",
+    "content": {
+      "sections": [
+        { "title": "Try-Catch-Finally", "content": "try { code } catch(error) { handle } finally { always execute }." },
+        { "title": "Error Types", "content": "Error, SyntaxError, ReferenceError, TypeError, RangeError, URIError." },
+        { "title": "Throw Statement", "content": "throw new Error('message') to create custom errors." },
+        { "title": "Error Object", "content": "error.name, error.message, error.stack for debugging information." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "error-handling", "try-catch", "exceptions"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Error Handler",
+    "views": 1340,
+    "likes": 330
+  },
+  {
+    "title": "JavaScript Asynchronous Programming",
+    "description": "Master async operations with callbacks, promises, and async/await.",
+    "content": {
+      "sections": [
+        { "title": "Callbacks", "content": "Functions passed as arguments to be executed after another function completes." },
+        { "title": "Promises", "content": "new Promise((resolve, reject) => { }).then().catch().finally() for async operations." },
+        { "title": "Async/Await", "content": "async function f() { const result = await promise; } for cleaner async code." },
+        { "title": "Fetch API", "content": "fetch(url).then(response => response.json()).then(data => { }) for HTTP requests." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "async", "promises", "async-await", "callbacks"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Async Expert",
+    "views": 1890,
+    "likes": 480
+  },
+  {
+    "title": "JavaScript Versions and Modern Features",
+    "description": "Understand ES6+ features and JavaScript version evolution.",
+    "content": {
+      "sections": [
+        { "title": "ES6 (ES2015)", "content": "let/const, arrow functions, template literals, classes, modules, destructuring." },
+        { "title": "ES7-ES2022", "content": "Array.includes(), exponentiation operator, async/await, optional chaining (?.), nullish coalescing (??)." },
+        { "title": "Browser Compatibility", "content": "Use Babel and polyfills to support modern JavaScript in older browsers." },
+        { "title": "Strict Mode", "content": "'use strict'; to enforce stricter parsing and error handling." }
+      ]
+    },
+    "category": "JavaScript",
+    "tags": ["JavaScript", "ES6", "modern-js", "versions", "compatibility"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "JS Evolutionist",
+    "views": 1520,
+    "likes": 380
+  },
+  {
+    "title": "Introduction to ReactJS",
+    "description": "Learn what React is, its core concepts, and why it's popular for building user interfaces.",
+    "content": {
+      "sections": [
+        { "title": "What is React?", "content": "React is a JavaScript library for building user interfaces, particularly single-page applications where data changes over time." },
+        { "title": "Virtual DOM", "content": "React uses a virtual DOM to optimize rendering performance by minimizing direct DOM manipulation." },
+        { "title": "Component-Based Architecture", "content": "React applications are built using reusable components that manage their own state and render UI." },
+        { "title": "React Ecosystem", "content": "Understand how React works with other libraries like React Router for routing and Redux for state management." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "introduction", "virtual-dom", "components"],
+    "level": "Beginner",
+    "published": true,
+    "author": "React Core Team",
+    "views": 2850,
+    "likes": 720
+  },
+  {
+    "title": "ES6 Features for React Development",
+    "description": "Essential ES6 features you need to know for effective React development.",
+    "content": {
+      "sections": [
+        { "title": "Arrow Functions", "content": "const MyComponent = () => { return <div>Hello</div>; } - concise syntax and lexical this binding." },
+        { "title": "Destructuring", "content": "const { prop1, prop2 } = this.props; - easily extract values from objects and arrays." },
+        { "title": "Template Literals", "content": "`Hello ${name}` - string interpolation and multi-line strings without concatenation." },
+        { "title": "Modules (Import/Export)", "content": "import React from 'react'; export default MyComponent; - modular code organization." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "ES6", "javascript", "modern-js"],
+    "level": "Beginner",
+    "published": true,
+    "author": "JavaScript Expert",
+    "views": 1960,
+    "likes": 510
+  },
+  {
+    "title": "JSX and React Attributes",
+    "description": "Understanding JSX syntax and how to use attributes in React elements.",
+    "content": {
+      "sections": [
+        { "title": "JSX Basics", "content": "JavaScript XML syntax that looks like HTML but gets compiled to JavaScript: <div className='app'>Content</div>" },
+        { "title": "className vs class", "content": "Use className instead of class since class is a reserved keyword in JavaScript." },
+        { "title": "Event Handling", "content": "onClick={handleClick} - camelCase event handlers instead of lowercase." },
+        { "title": "Style Attribute", "content": "style={{ color: 'red', fontSize: '16px' }} - object with camelCase properties." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "JSX", "attributes", "syntax"],
+    "level": "Beginner",
+    "published": true,
+    "author": "React Developer",
+    "views": 1780,
+    "likes": 450
+  },
+  {
+    "title": "React Components",
+    "description": "Creating and using components, the building blocks of React applications.",
+    "content": {
+      "sections": [
+        { "title": "Functional Components", "content": "const Welcome = () => { return <h1>Hello</h1>; } - modern, simpler component syntax." },
+        { "title": "Component Composition", "content": "Combine multiple components to build complex UIs: <App><Header /><Content /></App>" },
+        { "title": "Component Reusability", "content": "Create reusable components that can be used throughout your application." },
+        { "title": "Component Naming", "content": "Use PascalCase for component names: MyComponent instead of myComponent." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "components", "functional", "composition"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Component Architect",
+    "views": 2120,
+    "likes": 580
+  },
+  {
+    "title": "React Class Components",
+    "description": "Understanding class components and when to use them (though functional components are now preferred).",
+    "content": {
+      "sections": [
+        { "title": "Class Syntax", "content": "class Welcome extends React.Component { render() { return <h1>Hello</h1>; } }" },
+        { "title": "State in Class Components", "content": "this.state = { count: 0 }; and this.setState({ count: 1 }); for managing state." },
+        { "title": "Lifecycle Methods", "content": "componentDidMount(), componentDidUpdate(), componentWillUnmount() for side effects." },
+        { "title": "When to Use Class Components", "content": "Mainly for legacy code or when using Error Boundaries (getDerivedStateFromError)." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "class-components", "lifecycle", "state"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "React Veteran",
+    "views": 1450,
+    "likes": 380
+  },
+  {
+    "title": "React Props",
+    "description": "Passing data between components using props (properties).",
+    "content": {
+      "sections": [
+        { "title": "Passing Props", "content": "<User name='John' age={25} /> - pass data as attributes to child components." },
+        { "title": "Receiving Props", "content": "const User = (props) => { return <div>{props.name}</div>; } or using destructuring." },
+        { "title": "Prop Types", "content": "import PropTypes from 'prop-types'; User.propTypes = { name: PropTypes.string.isRequired };" },
+        { "title": "Default Props", "content": "User.defaultProps = { age: 18 }; - default values for optional props." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "props", "properties", "data-flow"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Props Master",
+    "views": 1890,
+    "likes": 490
+  },
+  {
+    "title": "React Events",
+    "description": "Handling user interactions and events in React components.",
+    "content": {
+      "sections": [
+        { "title": "Event Handlers", "content": "const handleClick = () => {}; <button onClick={handleClick}>Click</button>" },
+        { "title": "Event Object", "content": "const handleClick = (e) => { e.preventDefault(); }; - synthetic event object." },
+        { "title": "Passing Arguments", "content": "<button onClick={() => handleEdit(item.id)}>Edit</button> - arrow functions for arguments." },
+        { "title": "Common Events", "content": "onClick, onChange, onSubmit, onKeyDown, onMouseOver, and other DOM events." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "events", "event-handling", "interaction"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Event Specialist",
+    "views": 1670,
+    "likes": 430
+  },
+  {
+    "title": "Lists and Keys in React",
+    "description": "Rendering lists of data and understanding the importance of keys.",
+    "content": {
+      "sections": [
+        { "title": "Rendering Lists", "content": "users.map(user => <li key={user.id}>{user.name}</li>) - using map() to render arrays." },
+        { "title": "Keys", "content": "key={uniqueId} - helps React identify which items have changed, been added or removed." },
+        { "title": "Key Best Practices", "content": "Use unique, stable IDs from your data rather than array indices when possible." },
+        { "title": "Conditional Rendering in Lists", "content": "Combine map() with conditional logic to filter or transform list items." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "lists", "keys", "rendering", "arrays"],
+    "level": "Beginner",
+    "published": true,
+    "author": "List Expert",
+    "views": 1540,
+    "likes": 400
+  },
+  {
+    "title": "Conditional Rendering in React",
+    "description": "Different techniques for conditionally rendering components and elements.",
+    "content": {
+      "sections": [
+        { "title": "If Statements", "content": "if (isLoggedIn) { return <Welcome />; } else { return <Login />; }" },
+        { "title": "Ternary Operator", "content": "{isLoggedIn ? <Welcome /> : <Login />} - inline conditional rendering." },
+        { "title": "Logical && Operator", "content": "{isLoading && <Spinner />} - render component only if condition is true." },
+        { "title": "Switch Statements", "content": "Use switch statements or object lookups for multiple conditional cases." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "conditional", "rendering", "logic"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Conditional Pro",
+    "views": 1720,
+    "likes": 440
+  },
+  {
+    "title": "Forms in React",
+    "description": "Handling forms, form data, and form validation in React applications.",
+    "content": {
+      "sections": [
+        { "title": "Controlled Components", "content": "const [value, setValue] = useState(''); <input value={value} onChange={(e) => setValue(e.target.value)} />" },
+        { "title": "Form Submission", "content": "<form onSubmit={handleSubmit}> - prevent default behavior and handle data." },
+        { "title": "Multiple Inputs", "content": "Use computed property names: onChange={(e) => setData({...data, [e.target.name]: e.target.value})}" },
+        { "title": "Form Validation", "content": "Implement validation logic in submit handlers or using custom hooks/libraries." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "forms", "validation", "controlled-components"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Form Specialist",
+    "views": 1630,
+    "likes": 420
+  },
+  {
+    "title": "Checkboxes and Textareas in React",
+    "description": "Handling checkboxes, radio buttons, and textareas in React forms.",
+    "content": {
+      "sections": [
+        { "title": "Checkboxes", "content": "const [isChecked, setIsChecked] = useState(false); <input type='checkbox' checked={isChecked} onChange={() => setIsChecked(!isChecked)} />" },
+        { "title": "Radio Buttons", "content": "Use same name attribute and manage selected value with state." },
+        { "title": "Textareas", "content": "Similar to text inputs: <textarea value={text} onChange={(e) => setText(e.target.value)} />" },
+        { "title": "Select Dropdowns", "content": "<select value={selected} onChange={(e) => setSelected(e.target.value)}><option value='A'>A</option></select>" }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "forms", "checkboxes", "textareas", "inputs"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Input Expert",
+    "views": 1480,
+    "likes": 380
+  },
+  {
+    "title": "Sass with React",
+    "description": "Using Sass preprocessor for more powerful and maintainable styling in React.",
+    "content": {
+      "sections": [
+        { "title": "Sass Installation", "content": "npm install sass - install Sass compiler for React projects." },
+        { "title": "Sass Modules", "content": "import styles from './App.module.scss'; - scoped styles with CSS Modules." },
+        { "title": "Sass Features", "content": "Variables, nesting, mixins, functions, and partials for organized styling." },
+        { "title": "CSS-in-JS Alternatives", "content": "Styled Components, Emotion, or CSS Modules as alternative styling approaches." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "Sass", "styling", "CSS", "preprocessor"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Styling Expert",
+    "views": 1390,
+    "likes": 360
+  },
+  {
+    "title": "React Hooks",
+    "description": "Modern React feature that lets you use state and other React features in functional components.",
+    "content": {
+      "sections": [
+        { "title": "useState", "content": "const [state, setState] = useState(initialValue); - manage component state." },
+        { "title": "useEffect", "content": "useEffect(() => { /* effect */ }, [dependencies]); - handle side effects." },
+        { "title": "Custom Hooks", "content": "function useCustomHook() { } - extract and reuse stateful logic between components." },
+        { "title": "Other Built-in Hooks", "content": "useContext, useReducer, useCallback, useMemo, useRef, and more." }
+      ]
+    },
+    "category": "ReactJS",
+    "tags": ["ReactJS", "hooks", "useState", "useEffect", "functional"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Hooks Expert",
+    "views": 2250,
+    "likes": 620
+  },
+
+
+
+  {
+    "title": "Introduction to Node.js",
+    "description": "Learn what Node.js is, its architecture, and why it's popular for server-side development.",
+    "content": {
+      "sections": [
+        { "title": "What is Node.js?", "content": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine that allows JavaScript to run on the server." },
+        { "title": "Event-Driven Architecture", "content": "Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient for data-intensive real-time applications." },
+        { "title": "Single-Threaded with Event Loop", "content": "Node.js operates on a single thread using an event loop for non-blocking operations, making it highly scalable." },
+        { "title": "Use Cases", "content": "Ideal for building APIs, real-time applications, microservices, and server-side rendering." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "introduction", "event-driven", "server-side"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Node.js Core Team",
+    "views": 1950,
+    "likes": 520
+  },
+  {
+    "title": "Asynchronous Programming in Node.js",
+    "description": "Understanding the asynchronous nature of Node.js and how to work with it effectively.",
+    "content": {
+      "sections": [
+        { "title": "Non-Blocking I/O", "content": "Node.js uses non-blocking operations allowing the server to handle multiple requests simultaneously without waiting for I/O operations to complete." },
+        { "title": "Callbacks", "content": "Traditional approach: fs.readFile('file.txt', (err, data) => { if (err) throw err; console.log(data); });" },
+        { "title": "Event Loop", "content": "The mechanism that allows Node.js to perform non-blocking I/O operations by offloading operations to the system kernel when possible." },
+        { "title": "Concurrency Model", "content": "How Node.js handles multiple operations concurrently using the event loop and worker threads." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "asynchronous", "callbacks", "event-loop"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Async Expert",
+    "views": 1780,
+    "likes": 460
+  },
+  {
+    "title": "Promises in Node.js",
+    "description": "Using Promises for better asynchronous code management and error handling.",
+    "content": {
+      "sections": [
+        { "title": "Promise Basics", "content": "const promise = new Promise((resolve, reject) => { /* async operation */ });" },
+        { "title": "Promise Methods", "content": ".then(), .catch(), .finally() for handling successful results, errors, and cleanup." },
+        { "title": "Promise Chaining", "content": "promise.then(result => { return anotherAsyncOp(result); }).then(newResult => { });" },
+        { "title": "Promise Utilities", "content": "Promise.all(), Promise.race(), Promise.allSettled() for handling multiple promises." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "promises", "asynchronous", "error-handling"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Promise Master",
+    "views": 1620,
+    "likes": 420
+  },
+  {
+    "title": "Async/Await in Node.js",
+    "description": "Modern syntax for writing asynchronous code that looks synchronous.",
+    "content": {
+      "sections": [
+        { "title": "Async Functions", "content": "async function fetchData() { } - functions that always return a promise." },
+        { "title": "Await Keyword", "content": "const data = await somePromise; - pauses execution until promise resolves." },
+        { "title": "Error Handling", "content": "Use try/catch blocks with async/await: try { const data = await fetchData(); } catch (error) { }" },
+        { "title": "Parallel Execution", "content": "Use Promise.all with await: const [result1, result2] = await Promise.all([promise1, promise2]);" }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "async-await", "modern-js", "asynchronous"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Async/Await Specialist",
+    "views": 1890,
+    "likes": 490
+  },
+  {
+    "title": "Error Handling in Node.js",
+    "description": "Proper techniques for handling and managing errors in Node.js applications.",
+    "content": {
+      "sections": [
+        { "title": "Error Objects", "content": "throw new Error('message'); - creating and throwing custom errors." },
+        { "title": "Try/Catch", "content": "Synchronous error handling with try { } catch (error) { } blocks." },
+        { "title": "Error-First Callbacks", "content": "Node.js convention: callback(err, result) where err is first parameter." },
+        { "title": "Global Error Handling", "content": "process.on('uncaughtException', (error) => { }); and process.on('unhandledRejection', (error) => { });" }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "error-handling", "exceptions", "best-practices"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Error Handling Pro",
+    "views": 1540,
+    "likes": 390
+  },
+  {
+    "title": "Node.js Modules System",
+    "description": "Understanding the CommonJS module system used by Node.js.",
+    "content": {
+      "sections": [
+        { "title": "Module Exports", "content": "module.exports = { functionName, variableName }; - exporting functionality." },
+        { "title": "Require Function", "content": "const module = require('./module'); - importing modules." },
+        { "title": "Built-in Modules", "content": "fs, path, http, os, events - core modules that come with Node.js." },
+        { "title": "Module Caching", "content": "Modules are cached after first require(), subsequent requires return the same instance." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "modules", "commonjs", "require", "exports"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Module Expert",
+    "views": 1720,
+    "likes": 440
+  },
+  {
+    "title": "ES Modules in Node.js",
+    "description": "Using modern ES6 import/export syntax in Node.js applications.",
+    "content": {
+      "sections": [
+        { "title": "Enabling ES Modules", "content": "Add \"type\": \"module\" to package.json or use .mjs file extension." },
+        { "title": "Import Syntax", "content": "import module from './module.js'; - modern import statements." },
+        { "title": "Export Syntax", "content": "export function name() { }; export default function() { }; - modern export statements." },
+        { "title": "Dual Package", "content": "Supporting both CommonJS and ES Modules in the same package for compatibility." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "es-modules", "import", "export", "modern-js"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "ES Modules Specialist",
+    "views": 1480,
+    "likes": 380
+  },
+  {
+    "title": "NPM and Package Management",
+    "description": "Managing dependencies and packages with Node Package Manager.",
+    "content": {
+      "sections": [
+        { "title": "NPM Basics", "content": "npm init, npm install, npm update, npm uninstall - basic package management commands." },
+        { "title": "Package Installation", "content": "npm install package-name (local), npm install -g package-name (global), npm install --save-dev (dev dependencies)." },
+        { "title": "Version Management", "content": "Semantic versioning: ^1.2.3 (compatible updates), ~1.2.3 (patch updates), 1.2.3 (exact version)." },
+        { "title": "NPM Scripts", "content": "\"scripts\": { \"start\": \"node app.js\", \"dev\": \"nodemon app.js\" } in package.json." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "npm", "package-management", "dependencies"],
+    "level": "Beginner",
+    "published": true,
+    "author": "NPM Expert",
+    "views": 1960,
+    "likes": 510
+  },
+  {
+    "title": "Package.json Configuration",
+    "description": "Understanding and configuring the package.json file for Node.js projects.",
+    "content": {
+      "sections": [
+        { "title": "Basic Properties", "content": "name, version, description, main, author, license - essential package metadata." },
+        { "title": "Dependencies", "content": "dependencies, devDependencies, peerDependencies - different types of package dependencies." },
+        { "title": "Scripts Section", "content": "Custom scripts for development, testing, building, and deployment." },
+        { "title": "Advanced Configuration", "content": "engines, keywords, repository, bugs, homepage - additional package information." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "package.json", "configuration", "metadata"],
+    "level": "Beginner",
+    "published": true,
+    "author": "Package Config Expert",
+    "views": 1630,
+    "likes": 420
+  },
+  {
+    "title": "HTTP Module in Node.js",
+    "description": "Creating HTTP servers and handling HTTP requests using the built-in http module.",
+    "content": {
+      "sections": [
+        { "title": "Creating HTTP Server", "content": "const http = require('http'); const server = http.createServer((req, res) => { });" },
+        { "title": "Request Handling", "content": "Access req.method, req.url, req.headers; handle different HTTP methods and routes." },
+        { "title": "Response Handling", "content": "Set res.statusCode, res.setHeader(), res.write(), res.end() to send responses." },
+        { "title": "Server Listening", "content": "server.listen(3000, () => { console.log('Server running on port 3000'); });" }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "http", "server", "web-server", "requests"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "HTTP Specialist",
+    "views": 1780,
+    "likes": 460
+  },
+  {
+    "title": "HTTPS Module and Security",
+    "description": "Creating secure HTTPS servers and understanding SSL/TLS in Node.js.",
+    "content": {
+      "sections": [
+        { "title": "HTTPS Server", "content": "const https = require('https'); const server = https.createServer(options, handler);" },
+        { "title": "SSL/TLS Certificates", "content": "Using SSL certificates: key, cert, ca for secure connections." },
+        { "title": "Certificate Generation", "content": "Using OpenSSL or tools like mkcert to generate development certificates." },
+        { "title": "Security Best Practices", "content": "Helmet.js, CORS, rate limiting, and other security middleware for production applications." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "https", "security", "ssl", "tls"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "Security Expert",
+    "views": 1450,
+    "likes": 380
+  },
+  {
+    "title": "File System Module (fs)",
+    "description": "Working with files and directories using Node.js fs module.",
+    "content": {
+      "sections": [
+        { "title": "File Operations", "content": "fs.readFile(), fs.writeFile(), fs.appendFile(), fs.unlink() - asynchronous file operations." },
+        { "title": "Directory Operations", "content": "fs.mkdir(), fs.readdir(), fs.rmdir() - working with directories." },
+        { "title": "Sync vs Async", "content": "Both synchronous (fs.readFileSync()) and asynchronous versions available." },
+        { "title": "Streams", "content": "fs.createReadStream(), fs.createWriteStream() for handling large files efficiently." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "filesystem", "fs", "files", "directories"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "File System Pro",
+    "views": 1670,
+    "likes": 430
+  },
+  {
+    "title": "Node.js and ES6+ Features",
+    "description": "Modern JavaScript features available and commonly used in Node.js.",
+    "content": {
+      "sections": [
+        { "title": "ES6 Support", "content": "let/const, arrow functions, template literals, destructuring, default parameters." },
+        { "title": "ES2017+ Features", "content": "Async/await, Object.values(), Object.entries(), String padding, shared memory." },
+        { "title": "Node.js Version Support", "content": "Different Node.js versions support different ES features - check compatibility." },
+        { "title": "Babel and Transpilation", "content": "Using Babel to use latest JavaScript features in older Node.js versions." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "ES6", "modern-js", "javascript-features"],
+    "level": "Intermediate",
+    "published": true,
+    "author": "JavaScript Modernizer",
+    "views": 1390,
+    "likes": 360
+  },
+  {
+    "title": "Socket.io for Real-time Applications",
+    "description": "Building real-time, bidirectional communication applications with Socket.io.",
+    "content": {
+      "sections": [
+        { "title": "Socket.io Basics", "content": "const io = require('socket.io')(server); io.on('connection', (socket) => { });" },
+        { "title": "Event Handling", "content": "socket.on('event', (data) => { }); socket.emit('event', data); - sending and receiving events." },
+        { "title": "Rooms and Namespaces", "content": "socket.join('room'); io.to('room').emit('event'); - organizing connections." },
+        { "title": "Real-time Features", "content": "Chat applications, live notifications, collaborative tools, and gaming." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "socket.io", "real-time", "websockets", "communication"],
+    "level": "Advanced",
+    "published": true,
+    "author": "Real-time Expert",
+    "views": 1520,
+    "likes": 410
+  },
+  {
+    "title": "WebSockets with Node.js",
+    "description": "Native WebSocket implementation for real-time communication without libraries.",
+    "content": {
+      "sections": [
+        { "title": "WebSocket Protocol", "content": "Understanding the WebSocket protocol and handshake process." },
+        { "title": "ws Library", "content": "const WebSocket = require('ws'); const wss = new WebSocket.Server({ port: 8080 });" },
+        { "title": "Native WebSocket API", "content": "Browser WebSocket API and Node.js WebSocket server implementation." },
+        { "title": "Use Cases", "content": "When to use native WebSockets vs Socket.io based on project requirements." }
+      ]
+    },
+    "category": "Node.js",
+    "tags": ["Node.js", "websockets", "real-time", "native", "communication"],
+    "level": "Advanced",
+    "published": true,
+    "author": "WebSocket Specialist",
+    "views": 1260,
+    "likes": 330
+  }
+
+
+]
+
+
+
